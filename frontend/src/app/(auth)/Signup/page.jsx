@@ -5,6 +5,8 @@ import { useState } from "react";
 import { Eye } from "lucide-react";
 import img from "@/assets/signupImg.jpg";
 import { useRouter } from "next/navigation";
+import logo from "../../../assets/codeofylogo.png";
+import Image from "next/image";
 
 function Signin() {
   const [showpassword, setshowpassword] = useState(false);
@@ -59,14 +61,18 @@ function Signin() {
       <div className="flex min-h-screen bg-white dark:bg-gray-900 transition-colors duration-300">
         <div className="flex w-full md:w-1/2 items-center justify-center bg-gray-100 dark:bg-gray-900 transition-colors duration-300">
           <div className="w-full max-w-md p-8 flex-col items-center">
-            {/* <img
-              src={logo}
-              alt="Codeofy Logo"
-              className="w-24 h-auto mb-4 hover:scale-105 transition-transform duration-300"
-            /> */}
-            <h1 className="text-3xl text-black dark:text-white font-bold uppercase flex justify-center text-center">
-              Welcome to Codeofy
-            </h1>
+            <div className="flex flex-col items-center mb-3">
+              <Image
+                src={logo}
+                alt="Codeofy Logo"
+                width={250}
+                height={250}
+                className="object-contain -mb-4"
+              />
+              <h1 className="text-3xl text-black dark:text-white font-bold uppercase flex justify-center text-center">
+                Welcome to Codeofy
+              </h1>
+            </div>
 
             <p className="text-gray-500 dark:text-gray-400 mt-2 mb-6 capitalize flex justify-center text-center">
               Please enter your details to create account

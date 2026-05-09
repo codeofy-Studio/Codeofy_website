@@ -4,6 +4,7 @@ import { Eye } from "lucide-react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import img from "@/assets/img.webp";
+import logo from "../../../assets/codeofylogo.png";
 import { useAuth } from "@/app/context/AuthContext";
 
 function Login() {
@@ -79,9 +80,18 @@ function Login() {
 
       <div className="flex w-full md:w-1/2 items-center justify-center bg-gray-100 dark:bg-gray-900 transition-colors duration-300">
         <div className="w-full max-w-md p-8">
-          <h1 className="text-3xl text-black dark:text-white font-bold uppercase text-center">
-            Welcome to Codeofy
-          </h1>
+          <div className="flex flex-col items-center mb-3">
+            <Image
+              src={logo}
+              alt="Codeofy Logo"
+              width={250}
+              height={250}
+              className="object-contain -mb-4"
+            />
+            <h1 className="text-3xl text-black dark:text-white font-bold uppercase text-center">
+              Welcome to Codeofy
+            </h1>
+          </div>
           <p className="text-gray-500 dark:text-gray-400 mt-2 mb-6 capitalize text-center">
             Put your details to Sign In
           </p>
@@ -145,7 +155,7 @@ function Login() {
             <div className="absolute left-0 top-1/2 w-full h-px bg-gray-300 dark:bg-gray-700 z-0"></div>
           </div>
 
-          <div className="grid gap-4"> 
+          <div className="grid gap-4">
             {icon.map((item, index) => {
               return (
                 <button
